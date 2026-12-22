@@ -12,9 +12,9 @@ I do data analytics, and I build AI systems, software, websites and games. I'm s
 
 It started in a remote village with a brick phone, chasing high scores in Snake.
 
-<img src="images/clipfarm.webp" width="100%" alt="ClipFarm, reviewing a finished vertical clip before it gets approved" />
+<a href="https://github.com/JlordS32/clipfarm-backend"><img src="images/clipfarm.webp" width="100%" alt="ClipFarm, reviewing a finished vertical clip before it gets approved" /></a>
 
-**ClipFarm turns long streams into short vertical clips.** It finds the moments worth keeping, cuts and captions them, and waits for you to approve each one. It all runs on your own computer.
+**ClipFarm turns long streams into short vertical clips.** It finds the moments worth keeping, cuts and captions them, and waits for you to approve each one. It all runs on your own computer. Open source: [backend](https://github.com/JlordS32/clipfarm-backend) and [web app](https://github.com/JlordS32/clipfarm-night-studio).
 <br />Python, FastAPI, PostgreSQL, FFmpeg, React, TypeScript
 
 <table>
