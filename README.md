@@ -1,22 +1,42 @@
-# Hi, I'm Jaylou
+<p align="center">
+  <img src="images/banner.svg" width="100%" alt="Jaylou. AI student in Sydney. I build apps and games. A game of Snake runs around the name." />
+</p>
 
-I'm a Computer Science (Honours) student at UTS in Sydney, majoring in AI. I build web apps, mobile apps and games, and I use AI tools to ship them faster.
+<p align="center">
+  <a href="https://jaylou.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/jlords32"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://jlords32.itch.io"><b>itch.io</b></a>
+</p>
 
-[Portfolio](https://jaylou.me) · [LinkedIn](https://linkedin.com/in/jlords32) · [itch.io](https://jlords32.itch.io)
+I grew up in a remote village with a brick phone, chasing high scores in Snake. Now I'm doing Computer Science (Honours) at UTS and making things of my own.
 
-## What I've been building
+<a href="https://jlords32.itch.io/let-go"><img src="images/let-go.webp" width="100%" alt="Let Go, four screens from the game" /></a>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Invoice App](https://github.com/JlordS32/invoice-app)** ([API](https://github.com/JlordS32/invoice-app-backend)) | Invoicing workspace for freelancers and small studios | React, TypeScript, Express, SQLite |
-| **[FilterPass](https://github.com/MeNMaHomies/filterpass-mobile)** ([benchmark](https://github.com/MeNMaHomies/filterpass-benchmark)) | Detects AI deepfake voices in live audio. Team project | React Native, Kotlin, PyTorch |
-| **[FatigueSense](https://github.com/Fatigue-Sense/fatigue-sense)** ([site](https://fatiguesense-landing.vercel.app)) | Tracks mental fatigue through a webcam. Team project, I lead it | Python, PyTorch, MediaPipe, YOLO |
-| **[Let Go](https://jlords32.itch.io/let-go)** | One-thumb climbing game with an online leaderboard | JavaScript, Canvas, Supabase |
-| **[MagiPlant](https://github.com/MeNMaHomies/MagiPlant)** ([play](https://jlords32.itch.io/magiplant)) | Tower defence game that started at a 36-hour game jam. Team project, I led it | Unity, C# |
+**A one-thumb climbing game.** Swing round a star, let go on the gold, stay above the water. [Play it in your browser](https://jlords32.itch.io/let-go).
 
-## What I work with
-
-- **Web:** React, TypeScript, Tailwind CSS, Node.js, Express, Supabase
-- **Mobile:** React Native, Expo
-- **AI and data:** Python, PyTorch, computer vision, audio models
-- **Games:** Unity, C#, plain JavaScript
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JlordS32/invoice-app"><img src="images/invoice-app.webp" width="100%" alt="Invoice App" /></a>
+      <br /><b>Invoicing for freelancers and small studios.</b>
+      <br />React, TypeScript, Express, SQLite
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MeNMaHomies/filterpass-mobile"><img src="images/filterpass.webp" width="100%" alt="FilterPass" /></a>
+      <br /><b>Catches AI deepfake voices in live audio.</b>
+      <br />React Native, Kotlin, PyTorch. Team project
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fatigue-Sense/fatigue-sense"><img src="images/fatiguesense.webp" width="100%" alt="FatigueSense" /></a>
+      <br /><b>Spots mental fatigue through a webcam.</b>
+      <br />Python, PyTorch, MediaPipe, YOLO. Team lead
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jlords32.itch.io/magiplant"><img src="images/magiplant.webp" width="100%" alt="MagiPlant" /></a>
+      <br /><b>Tower defence that began at a 36-hour game jam.</b>
+      <br />Unity, C#. Team lead
+    </td>
+  </tr>
+</table>
