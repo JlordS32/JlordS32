@@ -46,7 +46,7 @@ It started in a remote village with a brick phone, chasing high scores in Snake.
     <td width="50%" valign="top">
       <a href="https://jlords32.itch.io/let-go"><img src="images/let-go.webp" width="100%" alt="Let Go" /></a>
       <br /><b>A one-thumb climbing game. Core game built in 3 hours.</b>
-      <br />JavaScript, Canvas, Supabase. <a href="https://jlords32.itch.io/let-go">Play it in your browser</a>
+      <br />JavaScript, Canvas, Supabase. <a href="https://jlords32.itch.io/let-go">Play it</a> or <a href="https://github.com/JlordS32/let-go">read the code</a>
     </td>
     <td width="50%" valign="top">
       <img src="images/m365-reports.webp" width="100%" alt="M365 Reports, with sample data" />
