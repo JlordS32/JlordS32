@@ -1,19 +1,22 @@
+# Hi, I'm Jaylou
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jlords32) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/jlords32) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/jlords32) 
+I'm a Computer Science (Honours) student at UTS in Sydney, majoring in AI. I build web apps, mobile apps and games, and I use AI tools to ship them faster.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=JlordS32&theme=neon&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=JlordS32&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=JlordS32&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://jaylou.me) · [LinkedIn](https://linkedin.com/in/jlords32) · [itch.io](https://jlords32.itch.io)
 
----
-[![](https://komarev.com/ghpvc/?username=JlordS32&icon=0&color=0)](https://visitcount.itsvg.in)
+## What I've been building
 
-### ✍️ Random Dev Quote:
----
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Invoice App](https://github.com/JlordS32/invoice-app)** ([API](https://github.com/JlordS32/invoice-app-backend)) | Invoicing workspace for freelancers and small studios | React, TypeScript, Express, SQLite |
+| **[FilterPass](https://github.com/MeNMaHomies/filterpass-mobile)** ([benchmark](https://github.com/MeNMaHomies/filterpass-benchmark)) | Detects AI deepfake voices in live audio. Team project | React Native, Kotlin, PyTorch |
+| **[FatigueSense](https://github.com/Fatigue-Sense/fatigue-sense)** ([site](https://fatiguesense-landing.vercel.app)) | Tracks mental fatigue through a webcam. Team project, I lead it | Python, PyTorch, MediaPipe, YOLO |
+| **[Let Go](https://jlords32.itch.io/let-go)** | One-thumb climbing game with an online leaderboard | JavaScript, Canvas, Supabase |
+| **[MagiPlant](https://github.com/MeNMaHomies/MagiPlant)** ([play](https://jlords32.itch.io/magiplant)) | Tower defence game that started at a 36-hour game jam. Team project, I led it | Unity, C# |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I work with
+
+- **Web:** React, TypeScript, Tailwind CSS, Node.js, Express, Supabase
+- **Mobile:** React Native, Expo
+- **AI and data:** Python, PyTorch, computer vision, audio models
+- **Games:** Unity, C#, plain JavaScript
