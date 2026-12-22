@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" width="100%" alt="Jaylou. AI student in Sydney. I build apps and games. A game of Snake runs around the name." />
+  <img src="images/banner.svg" width="100%" alt="Jaylou. Data analytics, AI systems, software, websites and games. A game of Snake runs around the name." />
 </p>
 
 <p align="center">
@@ -8,11 +8,14 @@
   <a href="https://jlords32.itch.io"><b>itch.io</b></a>
 </p>
 
-I grew up in a remote village with a brick phone, chasing high scores in Snake. Now I'm doing Computer Science (Honours) at UTS and making things of my own.
+I do data analytics, and I build AI systems, software, websites and games. I'm studying Computer Science (Honours) at UTS in Sydney, majoring in AI.
 
-<a href="https://jlords32.itch.io/let-go"><img src="images/let-go.webp" width="100%" alt="Let Go, four screens from the game" /></a>
+It started in a remote village with a brick phone, chasing high scores in Snake.
 
-**A one-thumb climbing game.** Swing round a star, let go on the gold, stay above the water. [Play it in your browser](https://jlords32.itch.io/let-go).
+<img src="images/clipfarm.webp" width="100%" alt="ClipFarm, reviewing a finished vertical clip before it gets approved" />
+
+**ClipFarm turns long streams into short vertical clips.** It finds the moments worth keeping, cuts and captions them, and waits for you to approve each one. It all runs on your own computer.
+<br />Python, FastAPI, PostgreSQL, FFmpeg, React, TypeScript
 
 <table>
   <tr>
@@ -37,6 +40,18 @@ I grew up in a remote village with a brick phone, chasing high scores in Snake. 
       <a href="https://jlords32.itch.io/magiplant"><img src="images/magiplant.webp" width="100%" alt="MagiPlant" /></a>
       <br /><b>Tower defence that began at a 36-hour game jam.</b>
       <br />Unity, C#. Team lead
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jlords32.itch.io/let-go"><img src="images/let-go.webp" width="100%" alt="Let Go" /></a>
+      <br /><b>A one-thumb climbing game. Core game built in 3 hours.</b>
+      <br />JavaScript, Canvas, Supabase. <a href="https://jlords32.itch.io/let-go">Play it in your browser</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/m365-reports.webp" width="100%" alt="M365 Reports, with sample data" />
+      <br /><b>Turns Microsoft 365 licence data into client reports.</b>
+      <br />Python, Pandas, Plotly Dash, Microsoft Graph
     </td>
   </tr>
 </table>
