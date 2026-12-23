@@ -7,12 +7,13 @@
 
 <p align="center">
   <a href="https://jaylou.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://jaylou.me/jaylou-rasonabe-resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/jlords32"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/Jlords32"><b>Hugging Face</b></a> &nbsp;·&nbsp;
   <a href="https://jlords32.itch.io"><b>itch.io</b></a>
 </p>
 
-I do data analytics, and I build AI systems, software, websites and games. I'm studying Computer Science (Honours) at UTS in Sydney, majoring in AI.
+I do data analytics, and I build AI systems, software, websites and games. I'm studying Computing Science (Honours) at UTS in Sydney, majoring in AI.
 
 It started in a remote village with a brick phone, chasing high scores in Snake.
 
